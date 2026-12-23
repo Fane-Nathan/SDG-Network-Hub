@@ -7,8 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/build/assets/app-DrYIl-Dx.css">
-    <script type="module" src="/build/assets/app-Bj43h_rG.js" defer></script>
+    <link rel="stylesheet" href="/build/assets/app-D1py5QSM.css">
+    <script type="module" src="/build/assets/app-B9IIbDAe.js" defer></script>
     <link rel="icon" href="/sdg-icon.jpg">
     <script>
         // Initialize theme before page renders to prevent flash
